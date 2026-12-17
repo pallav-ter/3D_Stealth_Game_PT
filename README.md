@@ -76,3 +76,8 @@ Headphones are required: stereo sound is how you tell left from right.
 * A game that can be completed using audio alone
 * A clean GitHub repository with this `README.md`, short project notes (tools used, what broke, what you learned), and playtest notes from at least 3 testers
 * A 2-minute demo video
+
+
+## My Plan (pallav)
+
+* 

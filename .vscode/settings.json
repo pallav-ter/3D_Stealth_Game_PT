@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "3D_Stealth_Game.slnx"
+    "dotnet.defaultSolution": "3D_Stealth_Game_PT.slnx"
 }

@@ -80,4 +80,50 @@ Headphones are required: stereo sound is how you tell left from right.
 
 ## My Plan (pallav)
 
-* 
+Main plan to make this more like a puzzle game (later on)
+Inspired mainly from Kalson and Backrooms
+
+But first this 
+	Room 1: The Guard Hall. Guards patrol here. Find hiding spots (they chime when you reach them) and slip through the door to the vault.
+	Room 2: The Vault. The object is here, watched by sweeping security cameras. Time your moves by their hum and servo sounds.
+	Room 3: The Escape. Reach the exit carrying the object without being caught.
+	
+For this I am going to give the player UV radar which only works when pressed. This allows them to see where the CCTV camaras are looking.
+
+Now when the player starts it will be room zero where there will be a room talking about the items and it will be a lift to the Rooms above.
+
+The Starter Room
+- It will have a map of the rooms talking about them
+- It will have the required items and tips to use them.
+- Guards stop and them turn into any direction.
+- They will have a suspicious meter the closer the faster it fills.
+
+UI and Functions
+- Item Slot (2 slot) Left click to use
+- Sprint Bar (Sprint will be limited)
+- Guards will be faster than walking but slower than Sprint
+- Guards will have keys to next door and right click to steal.
+- Suspicion Meter on the right bottom
+- HP bar/number on the right bottom (100 HP)
+- Pressing Tab reaveals the usage of the item
+- There will be a usage meter for guns and UV radar cooldown. (Bottom Left)
+- Objectives / Tips (Top Right)
+- The UV Radar will have Green Effect, Cameras will be red (and their area) and Doors will having some sound
+- Guards will have guns and you will be able to pick them up
+- Guns : Handgun (Accutate but slow - 5HP) Shotgun (will have 10 pallets with 3HP each)
+- Shotguns will have recoil so you can fly up and no reloading but limmited ammo, 15 for Handgun and 5 Shotgun.
+- F to use a hiding spot
+
+Room 1 (Guard Room)
+- They will be mooving 
+
+
+The other games will have -
+	- Puzzles with no time limit (starters)
+	- Puzzle with an enemy
+	- Puzzle with time limit (through a monster ?)
+	
+There will also be some mini games.
+ 	- games inspired from squid games.
+ 	- left and right turns
+ 	- button presses
